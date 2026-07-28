@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Dream Team Solutions LLC — Professional Commercial & Residential Cleaning Services in Eagle Mountain, UT. Over 2+ years of experience. Call (385) 383-6456 for a free quote." />
+  <meta name="keywords" content="cleaning services, commercial cleaning, residential cleaning, Eagle Mountain UT, Dream Team Solutions" />
+  <meta property="og:title" content="Dream Team Solutions LLC | Cleaning Services" />
+  <meta property="og:description" content="Professional cleaning services in Eagle Mountain, UT. Commercial & residential. 2+ years experience." />
+  <meta property="og:type" content="website" />
+  <title>Dream Team Solutions LLC | Professional Cleaning Services — Eagle Mountain, UT</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800&family=Source+Sans+3:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              red:   '#df281f',
+              blue:  '#083897',
+              black: '#202228',
+              white: '#ffffff',
+            }
+          },
+          fontFamily: {
+            heading: ['Lexend', 'sans-serif'],
+            body:    ['Source Sans 3', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="font-body bg-white text-brand-black antialiased">
+
+  <!-- SKIP LINK -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- HEADER / NAVBAR -->
+  <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300" role="banner">
+    <div class="navbar-inner">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-16 md:h-20">
+
+          <!-- Logo -->
+          <a href="#home" class="flex items-center gap-3 group" aria-label="Dream Team Solutions — Home">
+            <img src="images/logo-sem-fundo.png" alt="Dream Team Solutions Logo" class="h-10 md:h-12 w-auto object-contain transition-transform duration-300 group-hover:scale-105" />
+            <div class="hidden sm:block">
+              <p class="font-heading font-700 text-brand-red text-sm leading-tight tracking-wide">DREAM TEAM SOLUTIONS</p>
+              <p class="font-heading font-600 text-brand-black text-xs tracking-widest">CLEANING SERVICES</p>
+            </div>
+          </a>
+
+          <!-- Desktop Nav -->
+          <nav class="hidden lg:flex items-center gap-8" role="navigation" aria-label="Main navigation">
+            <a href="#home"     class="nav-link" id="nav-home">Home</a>
+            <a href="#services" class="nav-link" id="nav-services">Services</a>
+            <a href="#results"  class="nav-link" id="nav-results">Our Results</a>
+            <a href="#about"    class="nav-link" id="nav-about">About Us</a>
+            <a href="#contact"  class="nav-link" id="nav-contact">Contact</a>
+          </nav>
+
+          <!-- CTA + Hamburger -->
+          <div class="flex items-center gap-3">
+            <a href="tel:+13853836456" class="btn-primary hidden sm:flex items-center gap-2 text-sm" id="header-cta">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+              </svg>
+              (385) 383-6456
+            </a>
+            <button id="menu-toggle" class="lg:hidden p-2 rounded-lg text-brand-black hover:bg-gray-100 transition-colors" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="mobile-menu">
+              <svg id="hamburger-icon" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+              </svg>
+              <svg id="close-icon" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="lg:hidden hidden mobile-menu-panel" role="navigation" aria-label="Mobile navigation">
+      <div class="max-w-7xl mx-auto px-4 py-4 flex flex-col gap-1">
+        <a href="#home"     class="mobile-nav-link" id="mobile-nav-home">Home</a>
+        <a href="#services" class="mobile-nav-link" id="mobile-nav-services">Services</a>
+        <a href="#results"  class="mobile-nav-link" id="mobile-nav-results">Our Results</a>
+        <a href="#about"    class="mobile-nav-link" id="mobile-nav-about">About Us</a>
+        <a href="#contact"  class="mobile-nav-link" id="mobile-nav-contact">Contact</a>
+        <a href="tel:+13853836456" class="btn-primary mt-3 text-center flex items-center justify-center gap-2" id="mobile-call-btn">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+          </svg>
+          Call (385) 383-6456
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main id="main-content">
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero-section relative min-h-screen flex items-center justify-center overflow-hidden" aria-label="Hero">
+      <div class="hero-bg absolute inset-0" aria-hidden="true"></div>
+      <div class="hero-overlay absolute inset-0" aria-hidden="true"></div>
+
+      <div class="sparkle sparkle-1" aria-hidden="true"></div>
+      <div class="sparkle sparkle-2" aria-hidden="true"></div>
+      <div class="sparkle sparkle-3" aria-hidden="true"></div>
+      <div class="sparkle sparkle-4" aria-hidden="true"></div>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32 md:py-40">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+
+          <!-- Hero Text -->
+          <div class="text-center lg:text-left">
+            <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full px-4 py-2 text-white text-sm font-medium mb-6 animate-fade-up">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-yellow-400" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+              </svg>
+              Eagle Mountain, UT &bull; Over 2+ Years of Experience
+            </div>
+
+            <h1 class="font-heading font-800 text-4xl sm:text-5xl md:text-6xl text-white leading-tight mb-6 animate-fade-up" style="animation-delay:0.1s">
+              Professional<br/>
+              <span class="text-brand-red">Cleaning</span><br/>
+              <span class="hero-gold">Solutions</span>
+            </h1>
+
+            <p class="text-white/85 text-lg md:text-xl leading-relaxed mb-8 max-w-xl mx-auto lg:mx-0 animate-fade-up" style="animation-delay:0.2s">
+              From sparkling homes to spotless offices — Dream Team Solutions delivers exceptional cleaning services tailored to your needs.
+            </p>
+
+            <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start animate-fade-up" style="animation-delay:0.3s">
+              <a href="#contact" class="btn-hero-primary" id="hero-quote-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/>
+                </svg>
+                Get a Free Quote
+              </a>
+              <a href="tel:+13853836456" class="btn-hero-secondary" id="hero-call-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                </svg>
+                (385) 383-6456
+              </a>
+            </div>
+
+            <!-- Trust signals -->
+            <div class="flex flex-wrap items-center justify-center lg:justify-start gap-6 mt-10 animate-fade-up" style="animation-delay:0.4s">
+              <div class="trust-badge">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-brand-red" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                </svg>
+                <span>Insured &amp; Trusted</span>
+              </div>
+              <div class="trust-badge">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-brand-red" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                </svg>
+                <span>On-Time Service</span>
+              </div>
+              <div class="trust-badge">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-brand-red" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M14 10h4.764a2 2 0 011.789 2.894l-3.5 7A2 2 0 0115.263 21h-4.017c-.163 0-.326-.02-.485-.06L7 20m7-10V5a2 2 0 00-2-2h-.095c-.5 0-.905.405-.905.905 0 .714-.211 1.412-.608 2.006L7 11v9m7-10h-2M7 20H5a2 2 0 01-2-2v-6a2 2 0 012-2h2.5"/>
+                </svg>
+                <span>Satisfaction Guaranteed</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero Logo -->
+          <div class="flex justify-center lg:justify-end animate-fade-left" style="animation-delay:0.2s">
+            <div class="hero-logo-wrapper relative">
+              <div class="hero-logo-glow" aria-hidden="true"></div>
+              <div class="hero-logo-card floating-animation">
+                <img src="images/logo-completa-sem-fundo.png" alt="Dream Team Solutions Cleaning Services" class="w-64 sm:w-80 md:w-[360px] object-contain drop-shadow-md" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll indicator -->
+      <div class="absolute bottom-8 left-1/2 -translate-x-1/2 scroll-indicator" aria-hidden="true">
+        <div class="scroll-dot"></div>
+      </div>
+    </section>
+
+    <!-- STATS BAR -->
+    <section class="stats-bar py-8 md:py-10" aria-label="Key statistics">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8">
+          <div class="stat-item text-center">
+            <div class="stat-number font-heading text-4xl md:text-5xl text-brand-red">2+</div>
+            <div class="stat-label text-sm text-white/70 mt-1 uppercase tracking-widest">Years Experience</div>
+          </div>
+          <div class="stat-item text-center">
+            <div class="stat-number font-heading text-4xl md:text-5xl text-brand-red">500+</div>
+            <div class="stat-label text-sm text-white/70 mt-1 uppercase tracking-widest">Happy Clients</div>
+          </div>
+          <div class="stat-item text-center">
+            <div class="stat-number font-heading text-4xl md:text-5xl text-brand-red">100%</div>
+            <div class="stat-label text-sm text-white/70 mt-1 uppercase tracking-widest">Satisfaction</div>
+          </div>
+          <div class="stat-item text-center">
+            <div class="stat-number font-heading text-4xl md:text-5xl text-brand-red">5&#9733;</div>
+            <div class="stat-label text-sm text-white/70 mt-1 uppercase tracking-widest">Google Rating</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="services" class="py-20 md:py-28 bg-gray-50" aria-label="Our Services">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="text-center mb-16 reveal">
+          <span class="section-tag">What We Offer</span>
+          <h2 class="font-heading font-700 text-3xl sm:text-4xl md:text-5xl text-brand-black mt-3 mb-5">
+            Our <span class="text-brand-red">Cleaning</span> Services
+          </h2>
+          <p class="text-gray-600 text-lg max-w-2xl mx-auto leading-relaxed">
+            We provide comprehensive cleaning solutions for homes and businesses across Eagle Mountain and surrounding areas.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8 mb-16">
+
+          <!-- Residential -->
+          <div class="service-card reveal" id="service-residential">
+            <div class="service-card-image">
+              <img src="images/cleaning_service_2.png" alt="Residential cleaning service" class="w-full h-56 object-cover" loading="lazy" />
+              <div class="service-card-badge residential-badge">Residential</div>
+            </div>
+            <div class="service-card-body">
+              <div class="service-icon residential-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/>
+                </svg>
+              </div>
+              <h3 class="font-heading font-700 text-2xl text-brand-black mb-3">Home Cleaning</h3>
+              <p class="text-gray-600 leading-relaxed mb-5">Your home deserves the best care. Our residential cleaning team transforms your living spaces — leaving every corner spotless, fresh, and welcoming.</p>
+              <ul class="service-list">
+                <li>Deep cleaning &amp; regular maintenance</li>
+                <li>Bedroom, bathroom &amp; kitchen cleaning</li>
+                <li>Carpet &amp; floor cleaning</li>
+                <li>Move-in / Move-out cleaning</li>
+                <li>Window &amp; surface detailing</li>
+              </ul>
+              <a href="#contact" class="btn-service mt-6 inline-flex items-center gap-2" id="residential-quote-btn">
+                Get a Quote
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Commercial -->
+          <div class="service-card reveal" id="service-commercial" style="animation-delay:0.15s">
+            <div class="service-card-image">
+              <img src="images/cleaning_service_1.png" alt="Commercial cleaning service" class="w-full h-56 object-cover" loading="lazy" />
+              <div class="service-card-badge commercial-badge">Commercial</div>
+            </div>
+            <div class="service-card-body">
+              <div class="service-icon commercial-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
+                </svg>
+              </div>
+              <h3 class="font-heading font-700 text-2xl text-brand-black mb-3">Commercial Cleaning</h3>
+              <p class="text-gray-600 leading-relaxed mb-5">A clean workplace drives productivity and leaves lasting impressions. We keep your business environment pristine, professional, and sanitized.</p>
+              <ul class="service-list">
+                <li>Office &amp; workspace cleaning</li>
+                <li>Retail &amp; storefront cleaning</li>
+                <li>Post-construction cleanup</li>
+                <li>Restroom sanitization</li>
+                <li>Scheduled maintenance plans</li>
+              </ul>
+              <a href="#contact" class="btn-service btn-service-blue mt-6 inline-flex items-center gap-2" id="commercial-quote-btn">
+                Get a Quote
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Extended Services -->
+        <div class="reveal">
+          <h3 class="font-heading font-700 text-2xl text-center text-brand-black mb-8">Extended Services</h3>
+          <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
+            <div class="extended-service-card" id="ext-carpet">
+              <div class="extended-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4 6a2 2 0 012-2h12a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM4 14a2 2 0 012-2h12a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2z"/>
+                </svg>
+              </div>
+              <span>Carpet Cleaning</span>
+            </div>
+            <div class="extended-service-card" id="ext-tiles">
+              <div class="extended-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4 5a1 1 0 011-1h4a1 1 0 011 1v4a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM14 5a1 1 0 011-1h4a1 1 0 011 1v4a1 1 0 01-1 1h-4a1 1 0 01-1-1V5zM4 15a1 1 0 011-1h4a1 1 0 011 1v4a1 1 0 01-1 1H5a1 1 0 01-1-1v-4zM14 15a1 1 0 011-1h4a1 1 0 011 1v4a1 1 0 01-1 1h-4a1 1 0 01-1-1v-4z"/>
+                </svg>
+              </div>
+              <span>Tile &amp; Grout</span>
+            </div>
+            <div class="extended-service-card" id="ext-stairs">
+              <div class="extended-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 21h18M3 10h18M3 7l9-4 9 4M4 10h16v11H4V10z"/>
+                </svg>
+              </div>
+              <span>Stairs &amp; Hallways</span>
+            </div>
+            <div class="extended-service-card" id="ext-movein">
+              <div class="extended-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 7H5a2 2 0 00-2 2v9a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2h-3m-1 4l-3 3m0 0l-3-3m3 3V4"/>
+                </svg>
+              </div>
+              <span>Move-In/Out</span>
+            </div>
+            <div class="extended-service-card" id="ext-windows">
+              <div class="extended-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 3H5a2 2 0 00-2 2v4m6-6h10a2 2 0 012 2v4M9 3v18m0 0h10a2 2 0 002-2V9M9 21H5a2 2 0 01-2-2V9m0 0h18"/>
+                </svg>
+              </div>
+              <span>Windows</span>
+            </div>
+            <div class="extended-service-card" id="ext-deep">
+              <div class="extended-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/>
+                </svg>
+              </div>
+              <span>Deep Cleaning</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEFORE & AFTER SECTION -->
+    <section id="results" class="py-20 md:py-28 bg-brand-black relative overflow-hidden" aria-label="Our Results">
+      <div class="absolute inset-0 pointer-events-none" aria-hidden="true">
+        <div class="absolute top-0 left-0 w-96 h-96 bg-brand-red opacity-5 rounded-full filter blur-3xl -translate-x-1/2 -translate-y-1/2"></div>
+        <div class="absolute bottom-0 right-0 w-96 h-96 bg-brand-blue opacity-5 rounded-full filter blur-3xl translate-x-1/2 translate-y-1/2"></div>
+      </div>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="text-center mb-16 reveal">
+          <span class="section-tag-white">Proof of Quality</span>
+          <h2 class="font-heading font-700 text-3xl sm:text-4xl md:text-5xl text-white mt-3 mb-5">
+            Real <span class="text-brand-red">Results</span> — Before &amp; After
+          </h2>
+          <p class="text-white/70 text-lg max-w-2xl mx-auto leading-relaxed">
+            See the Dream Team difference. These are real transformations from our clients across Eagle Mountain, UT.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="before-after-card reveal" id="ba-card-1">
+            <div class="before-after-image-wrapper">
+              <img src="images/before_after_1.png" alt="Carpet before and after professional cleaning" class="w-full h-72 object-cover" loading="lazy" />
+              <div class="before-after-overlay">
+                <div class="ba-labels">
+                  <span class="ba-label before-label">Before</span>
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-white mx-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+                  <span class="ba-label after-label">After</span>
+                </div>
+              </div>
+            </div>
+            <div class="before-after-caption">
+              <p class="font-heading font-600 text-white">Carpet Deep Clean</p>
+              <p class="text-white/60 text-sm mt-1">Residential &bull; Eagle Mountain, UT</p>
+            </div>
+          </div>
+
+          <div class="before-after-card reveal" id="ba-card-2" style="animation-delay:0.15s">
+            <div class="before-after-image-wrapper">
+              <img src="images/before_after_2.png" alt="Tile and grout before and after cleaning" class="w-full h-72 object-cover" loading="lazy" />
+              <div class="before-after-overlay">
+                <div class="ba-labels">
+                  <span class="ba-label before-label">Before</span>
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-white mx-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+                  <span class="ba-label after-label">After</span>
+                </div>
+              </div>
+            </div>
+            <div class="before-after-caption">
+              <p class="font-heading font-600 text-white">Tile &amp; Grout Restoration</p>
+              <p class="text-white/60 text-sm mt-1">Residential &bull; Eagle Mountain, UT</p>
+            </div>
+          </div>
+
+          <div class="before-after-card reveal" id="ba-card-3" style="animation-delay:0.3s">
+            <div class="before-after-image-wrapper">
+              <img src="images/before_after_3.png" alt="Stairs carpet before and after cleaning" class="w-full h-72 object-cover" loading="lazy" />
+              <div class="before-after-overlay">
+                <div class="ba-labels">
+                  <span class="ba-label after-label">After</span>
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-white mx-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7 16l-4-4m0 0l4-4m-4 4h18"/></svg>
+                  <span class="ba-label before-label">Before</span>
+                </div>
+              </div>
+            </div>
+            <div class="before-after-caption">
+              <p class="font-heading font-600 text-white">Staircase Carpet Clean</p>
+              <p class="text-white/60 text-sm mt-1">Residential &bull; Eagle Mountain, UT</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-8 reveal">
+          <img src="images/cleaning_service_3.png" alt="Professional carpet cleaning equipment in action" class="w-full h-64 md:h-80 object-cover rounded-2xl shadow-2xl" loading="lazy" />
+        </div>
+
+        <div class="text-center mt-12 reveal">
+          <p class="text-white/80 text-lg mb-6">Ready to see these results in your space?</p>
+          <a href="#contact" class="btn-hero-primary inline-flex items-center gap-2" id="results-cta-btn">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/>
+            </svg>
+            Request Your Free Quote Today
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT / WHY CHOOSE US -->
+    <section id="about" class="py-20 md:py-28 bg-white" aria-label="About Us">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-16 items-center">
+
+          <!-- Image collage -->
+          <div class="reveal">
+            <div class="about-image-grid">
+              <div class="about-img-main">
+                <img src="images/cleaning_service_1.png" alt="Professional cleaning service team at work" class="w-full h-full object-cover" loading="lazy" />
+              </div>
+              <div class="about-img-side">
+                <img src="images/cleaning_service_3.png" alt="Carpet cleaning in action" class="w-full h-full object-cover" loading="lazy" />
+                <div class="about-badge-overlay">
+                  <div class="about-badge">
+                    <div class="font-heading font-800 text-2xl text-brand-red">2+</div>
+                    <div class="text-xs text-white/80 uppercase tracking-wider">Years of Excellence</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Content -->
+          <div class="reveal" style="animation-delay:0.2s">
+            <span class="section-tag">Why Choose Us</span>
+            <h2 class="font-heading font-700 text-3xl sm:text-4xl text-brand-black mt-3 mb-6">
+              We Don't Just Clean —<br/>
+              <span class="text-brand-red">We Transform</span>
+            </h2>
+            <p class="text-gray-600 leading-relaxed mb-8">
+              Dream Team Solutions LLC was founded with a simple mission: deliver spotless results and outstanding customer service every single time. Based in Eagle Mountain, UT, we bring professionalism, care, and attention to detail to every job.
+            </p>
+
+            <div class="space-y-5">
+              <div class="why-us-item">
+                <div class="why-us-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                </div>
+                <div>
+                  <h4 class="font-heading font-600 text-brand-black">Experienced &amp; Reliable Team</h4>
+                  <p class="text-gray-500 text-sm mt-0.5">Over 2 years serving Utah families and businesses with consistent excellence.</p>
+                </div>
+              </div>
+              <div class="why-us-item">
+                <div class="why-us-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                </div>
+                <div>
+                  <h4 class="font-heading font-600 text-brand-black">Eco-Friendly Products</h4>
+                  <p class="text-gray-500 text-sm mt-0.5">Safe for your family, pets, and the environment without compromising on cleaning power.</p>
+                </div>
+              </div>
+              <div class="why-us-item">
+                <div class="why-us-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                </div>
+                <div>
+                  <h4 class="font-heading font-600 text-brand-black">Flexible Scheduling</h4>
+                  <p class="text-gray-500 text-sm mt-0.5">We work around your schedule — weekdays, evenings, or weekends.</p>
+                </div>
+              </div>
+              <div class="why-us-item">
+                <div class="why-us-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                </div>
+                <div>
+                  <h4 class="font-heading font-600 text-brand-black">100% Satisfaction Guarantee</h4>
+                  <p class="text-gray-500 text-sm mt-0.5">Not satisfied? We'll come back and make it right — at no extra cost.</p>
+                </div>
+              </div>
+              <div class="why-us-item">
+                <div class="why-us-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                </div>
+                <div>
+                  <h4 class="font-heading font-600 text-brand-black">Google Verified Business</h4>
+                  <p class="text-gray-500 text-sm mt-0.5">Find us on Google Maps and read what our happy customers are saying.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap gap-4 mt-10">
+              <a href="#contact" class="btn-primary" id="about-quote-btn">Get a Free Quote</a>
+              <a href="https://g.co/kgs/ALg3FLX" target="_blank" rel="noopener noreferrer" class="btn-outline" id="about-google-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12.545 10.239v3.821h5.445c-.712 2.315-2.647 3.972-5.445 3.972a6.033 6.033 0 110-12.064c1.498 0 2.866.549 3.921 1.453l2.814-2.814A9.969 9.969 0 0012.545 2C7.021 2 2.543 6.477 2.543 12s4.478 10 10.002 10c8.396 0 10.249-7.85 9.426-11.748l-9.426-.013z"/>
+                </svg>
+                View on Google
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="py-20 md:py-24 bg-gray-50" aria-label="Customer testimonials">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12 reveal">
+          <span class="section-tag">What Clients Say</span>
+          <h2 class="font-heading font-700 text-3xl sm:text-4xl text-brand-black mt-3">
+            Trusted by <span class="text-brand-red">Families &amp; Businesses</span>
+          </h2>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="testimonial-card reveal" id="testimonial-1">
+            <div class="stars" aria-label="5 out of 5 stars">
+              <svg class="h-5 w-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="h-5 w-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="h-5 w-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="h-5 w-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="h-5 w-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            </div>
+            <blockquote class="text-gray-600 mt-4 leading-relaxed italic">"Dream Team Solutions did an incredible job on our carpets! They look brand new. Professional, on time, and very friendly. Will definitely book again!"</blockquote>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">S</div>
+              <div>
+                <p class="font-heading font-600 text-brand-black">Sarah M.</p>
+                <p class="text-gray-400 text-xs">Eagle Mountain, UT</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card reveal" id="testimonial-2" style="animation-delay:0.15s">
+            <div class="stars" aria-label="5 out of 5 stars">
+              <svg class="h-5 w-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="h-5 w-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="h-5 w-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="h-5 w-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="h-5 w-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            </div>
+            <blockquote class="text-gray-600 mt-4 leading-relaxed italic">"We use Dream Team for our office cleaning every week. Always thorough, always on time. Our team loves coming into a clean workspace. Highly recommend for any business!"</blockquote>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar avatar-blue" aria-hidden="true">R</div>
+              <div>
+                <p class="font-heading font-600 text-brand-black">Robert K.</p>
+                <p class="text-gray-400 text-xs">Business Owner &bull; Eagle Mountain, UT</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card reveal" id="testimonial-3" style="animation-delay:0.3s">
+            <div class="stars" aria-label="5 out of 5 stars">
+              <svg class="h-5 w-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="h-5 w-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="h-5 w-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="h-5 w-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="h-5 w-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            </div>
+            <blockquote class="text-gray-600 mt-4 leading-relaxed italic">"Amazing move-out cleaning! They cleaned every corner thoroughly and we got our full deposit back. Fair pricing and exceptional work. Thank you Dream Team!"</blockquote>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar avatar-black" aria-hidden="true">J</div>
+              <div>
+                <p class="font-heading font-600 text-brand-black">Jessica L.</p>
+                <p class="text-gray-400 text-xs">Eagle Mountain, UT</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT / QUOTE SECTION -->
+    <section id="contact" class="py-20 md:py-28 bg-brand-blue relative overflow-hidden" aria-label="Contact and Quote Form">
+      <div class="absolute inset-0 pointer-events-none" aria-hidden="true">
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[700px] border border-white/10 rounded-full"></div>
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] border border-white/10 rounded-full"></div>
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[300px] h-[300px] border border-white/10 rounded-full"></div>
+      </div>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-16 items-start">
+
+          <!-- Contact Info -->
+          <div class="reveal">
+            <span class="section-tag-white">Get In Touch</span>
+            <h2 class="font-heading font-700 text-3xl sm:text-4xl text-white mt-3 mb-6">
+              Ready for a <span class="text-brand-red">Spotless</span> Space?
+            </h2>
+            <p class="text-white/80 leading-relaxed mb-10 text-lg">
+              Get your free, no-obligation quote today. Call us, send a message, or find us on Instagram and Google.
+            </p>
+
+            <div class="space-y-5">
+              <a href="tel:+13853836456" class="contact-info-card" id="contact-phone-card" aria-label="Call us at (385) 383-6456">
+                <div class="contact-info-icon red-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                  </svg>
+                </div>
+                <div>
+                  <p class="font-heading font-600 text-white">Call Us</p>
+                  <p class="text-white/70">(385) 383-6456</p>
+                </div>
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-white/40 ml-auto" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+              </a>
+
+              <a href="https://www.instagram.com/dreamteamsolutionsutah/" target="_blank" rel="noopener noreferrer" class="contact-info-card" id="contact-instagram-card" aria-label="Visit our Instagram page">
+                <div class="contact-info-icon instagram-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                  </svg>
+                </div>
+                <div>
+                  <p class="font-heading font-600 text-white">Instagram</p>
+                  <p class="text-white/70">@dreamteamsolutionsutah</p>
+                </div>
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-white/40 ml-auto" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+              </a>
+
+              <a href="https://g.co/kgs/ALg3FLX" target="_blank" rel="noopener noreferrer" class="contact-info-card" id="contact-google-card" aria-label="Find us on Google Maps">
+                <div class="contact-info-icon google-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12.545 10.239v3.821h5.445c-.712 2.315-2.647 3.972-5.445 3.972a6.033 6.033 0 110-12.064c1.498 0 2.866.549 3.921 1.453l2.814-2.814A9.969 9.969 0 0012.545 2C7.021 2 2.543 6.477 2.543 12s4.478 10 10.002 10c8.396 0 10.249-7.85 9.426-11.748l-9.426-.013z"/>
+                  </svg>
+                </div>
+                <div>
+                  <p class="font-heading font-600 text-white">Google Business</p>
+                  <p class="text-white/70">Eagle Mountain, UT &bull; 5&#9733; Reviews</p>
+                </div>
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-white/40 ml-auto" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+              </a>
+
+              <div class="contact-info-card no-hover">
+                <div class="contact-info-icon blue-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                  </svg>
+                </div>
+                <div>
+                  <p class="font-heading font-600 text-white">Location</p>
+                  <p class="text-white/70">Eagle Mountain, UT</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quote Form -->
+          <div class="reveal" style="animation-delay:0.2s">
+            <div class="quote-form-card">
+              <h3 class="font-heading font-700 text-2xl text-brand-black mb-2">Get Your Free Quote</h3>
+              <p class="text-gray-500 text-sm mb-6">Fill out the form and we'll get back to you within 24 hours.</p>
+
+              <div id="form-success" class="form-message success hidden" role="alert" aria-live="polite">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                <span>Thank you! We'll contact you shortly.</span>
+              </div>
+              <div id="form-error" class="form-message error hidden" role="alert" aria-live="assertive">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                <span>Something went wrong. Please call us at (385) 383-6456.</span>
+              </div>
+
+              <form id="quote-form" action="contact.php" method="POST" novalidate>
+                <div class="grid sm:grid-cols-2 gap-4 mb-4">
+                  <div class="form-group">
+                    <label for="name" class="form-label">Full Name <span class="text-brand-red" aria-hidden="true">*</span></label>
+                    <input type="text" id="name" name="name" class="form-input" placeholder="John Smith" required autocomplete="name" aria-required="true" />
+                    <span class="form-error-msg" id="name-error" role="alert"></span>
+                  </div>
+                  <div class="form-group">
+                    <label for="phone" class="form-label">Phone Number <span class="text-brand-red" aria-hidden="true">*</span></label>
+                    <input type="tel" id="phone" name="phone" class="form-input" placeholder="(385) 000-0000" required autocomplete="tel" aria-required="true" />
+                    <span class="form-error-msg" id="phone-error" role="alert"></span>
+                  </div>
+                </div>
+                <div class="form-group mb-4">
+                  <label for="email" class="form-label">Email Address <span class="text-brand-red" aria-hidden="true">*</span></label>
+                  <input type="email" id="email" name="email" class="form-input" placeholder="john@email.com" required autocomplete="email" aria-required="true" />
+                  <span class="form-error-msg" id="email-error" role="alert"></span>
+                </div>
+                <div class="form-group mb-4">
+                  <label for="service" class="form-label">Service Type <span class="text-brand-red" aria-hidden="true">*</span></label>
+                  <select id="service" name="service" class="form-input form-select" required aria-required="true">
+                    <option value="" disabled selected>Select a service...</option>
+                    <option value="Residential Cleaning">Residential Cleaning</option>
+                    <option value="Commercial Cleaning">Commercial Cleaning</option>
+                    <option value="Carpet Cleaning">Carpet Cleaning</option>
+                    <option value="Tile and Grout Cleaning">Tile &amp; Grout Cleaning</option>
+                    <option value="Move-In/Move-Out Cleaning">Move-In / Move-Out Cleaning</option>
+                    <option value="Deep Cleaning">Deep Cleaning</option>
+                    <option value="Window Cleaning">Window Cleaning</option>
+                    <option value="Other">Other</option>
+                  </select>
+                  <span class="form-error-msg" id="service-error" role="alert"></span>
+                </div>
+                <div class="form-group mb-6">
+                  <label for="message" class="form-label">Additional Details</label>
+                  <textarea id="message" name="message" class="form-input form-textarea" rows="4" placeholder="Tell us more about your space, size, special needs..."></textarea>
+                </div>
+                <button type="submit" id="submit-btn" class="btn-primary w-full justify-center flex items-center gap-2 text-base py-4">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"/></svg>
+                  <span id="submit-text">Send My Quote Request</span>
+                  <svg id="submit-spinner" class="h-5 w-5 animate-spin hidden" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" aria-hidden="true">
+                    <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                    <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                  </svg>
+                </button>
+                <p class="text-center text-gray-400 text-xs mt-4">
+                  Or call us directly: <a href="tel:+13853836456" class="text-brand-blue font-medium hover:underline" id="form-phone-link">(385) 383-6456</a>
+                </p>
+              </form>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-brand-black text-white" role="contentinfo">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+      <div class="grid md:grid-cols-3 gap-10">
+
+        <div>
+          <a href="#home" aria-label="Dream Team Solutions — back to top">
+            <div class="inline-block bg-white p-3 rounded-2xl mb-4 shadow-lg">
+              <img src="images/logo-completa-sem-fundo.png" alt="Dream Team Solutions Cleaning Services" class="h-20 w-auto object-contain" />
+            </div>
+          </a>
+          <p class="text-white/60 text-sm leading-relaxed max-w-xs">
+            Professional cleaning services for homes and businesses in Eagle Mountain, UT. Quality you can see. Results you can trust.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="font-heading font-600 text-white mb-4 uppercase tracking-wider text-sm">Quick Links</h4>
+          <nav aria-label="Footer navigation">
+            <ul class="space-y-2">
+              <li><a href="#home"     class="footer-link" id="footer-home">Home</a></li>
+              <li><a href="#services" class="footer-link" id="footer-services">Services</a></li>
+              <li><a href="#results"  class="footer-link" id="footer-results">Our Results</a></li>
+              <li><a href="#about"    class="footer-link" id="footer-about">About Us</a></li>
+              <li><a href="#contact"  class="footer-link" id="footer-contact">Get a Quote</a></li>
+            </ul>
+          </nav>
+        </div>
+
+        <div>
+          <h4 class="font-heading font-600 text-white mb-4 uppercase tracking-wider text-sm">Contact</h4>
+          <ul class="space-y-3 text-sm text-white/60">
+            <li class="flex items-center gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-brand-red shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+              <a href="tel:+13853836456" class="hover:text-white transition-colors" id="footer-phone">(385) 383-6456</a>
+            </li>
+            <li class="flex items-center gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-brand-red shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              Eagle Mountain, UT
+            </li>
+          </ul>
+          <div class="flex gap-4 mt-6">
+            <a href="https://www.instagram.com/dreamteamsolutionsutah/" target="_blank" rel="noopener noreferrer" class="social-icon" id="footer-instagram" aria-label="Instagram">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+            <a href="https://g.co/kgs/ALg3FLX" target="_blank" rel="noopener noreferrer" class="social-icon" id="footer-google" aria-label="Google Business">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.545 10.239v3.821h5.445c-.712 2.315-2.647 3.972-5.445 3.972a6.033 6.033 0 110-12.064c1.498 0 2.866.549 3.921 1.453l2.814-2.814A9.969 9.969 0 0012.545 2C7.021 2 2.543 6.477 2.543 12s4.478 10 10.002 10c8.396 0 10.249-7.85 9.426-11.748l-9.426-.013z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="border-t border-white/10 mt-10 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4">
+        <p class="text-white/40 text-sm text-center">
+          &copy; <span id="current-year"></span> Dream Team Solutions LLC. All rights reserved.
+        </p>
+        <p class="text-white/30 text-xs text-center">Professional Cleaning Services &bull; Eagle Mountain, UT</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING CALL BUTTON (Mobile) -->
+  <a href="tel:+13853836456" id="floating-call-btn" class="floating-call-btn" aria-label="Call Dream Team Solutions at (385) 383-6456">
+    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+    </svg>
+  </a>
+
+  <script src="main.js"></script>
+</body>
+</html>
