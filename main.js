@@ -20,7 +20,7 @@ if (yearEl) yearEl.textContent = new Date().getFullYear();
 
 /* =====================================================
    NAVBAR — scroll behavior + transparency on hero
-   ===================================================== */
+   ===================================================== 
 const navbar = $('#navbar');
 
 function updateNavbar() {
@@ -36,7 +36,7 @@ function updateNavbar() {
   }
 }
 updateNavbar();
-window.addEventListener('scroll', updateNavbar, { passive: true });
+window.addEventListener('scroll', updateNavbar, { passive: true });*/
 
 /* =====================================================
    MOBILE MENU
