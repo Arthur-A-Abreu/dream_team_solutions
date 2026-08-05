@@ -115,7 +115,7 @@ $htmlBody = <<<HTML
   </div>
   <div class="footer">
     Submitted on {$dateTime} &bull; IP: {$ip}<br/>
-    &copy; {$siteName} &mdash; Eagle Mountain, UT &bull; <a href="tel:+13853836456">(385) 383-6456</a>
+    &copy; {$siteName} &mdash; Eagle Mountain, UT &bull; <a href="tel:+13852530464">(385)253-0464</a>
   </div>
 </div>
 </body>
@@ -173,7 +173,7 @@ if ($sent) {
     <p>Hi <strong>{$name}</strong>,</p>
     <p>Thank you for reaching out! We've received your request for <strong>{$service}</strong> and our team will get back to you within 24 hours.</p>
     <p>In the meantime, feel free to call us directly:</p>
-    <a href="tel:+13853836456" class="cta">(385) 383-6456</a>
+    <a href="tel:+13852530464" class="cta">(385)253-0464</a>
     <p>We look forward to making your space spotless!</p>
     <p>— The Dream Team Solutions Team</p>
   </div>

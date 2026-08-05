@@ -10,7 +10,8 @@
   --brand-blue:  #083897;
   --brand-black: #202228;
   --brand-white: #ffffff;
-  --font-heading: 'Lexend', sans-serif;
+  --font-heading: 'Montserrat', 'Lexend', sans-serif;
+  --font-display: 'Archivo Black', sans-serif;
   --font-body:    'Source Sans 3', sans-serif;
 
   --transition-fast:   150ms ease-out;
@@ -50,6 +51,7 @@ img { display: block; max-width: 100%; }
   border-bottom: 1px solid rgba(0,0,0,0.10);
   transition: all var(--transition-normal);
 }
+
 /*#navbar.scrolled .navbar-inner {
   box-shadow: 0 4px 24px rgba(0,0,0,0.10);
 }
@@ -158,6 +160,13 @@ img { display: block; max-width: 100%; }
 }
 .btn-outline:hover { background: var(--brand-blue); color: #fff; transform: translateY(-1px); }
 .btn-outline:focus-visible { outline: 3px solid rgba(8,56,151,0.4); outline-offset: 3px; }
+
+.hero-h1-title {
+  font-family: var(--font-display);
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  text-shadow: 0 4px 30px rgba(0,0,0,0.3);
+}
 
 .btn-hero-primary {
   display: inline-flex;
